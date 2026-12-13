@@ -9,7 +9,6 @@ __pycache__/
 *.sqlite3
 
 # Dataset
-south/dataset/*.csv
 
 # Node
 north/node_modules/
@@ -27,3 +26,7 @@ Thumbs.db
 # Frontend
 frontend/node_modules/
 frontend/dist/
+
+# Local backups and cleanup archive
+cleanup_archive/
+requirements_before_cleanup.txt
